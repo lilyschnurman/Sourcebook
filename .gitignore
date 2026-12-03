@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+
+# Keep private files under documents/ out of Git by default.
+documents/*
+!documents/.gitkeep
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+.sourcebook_cache/
+.agents/
